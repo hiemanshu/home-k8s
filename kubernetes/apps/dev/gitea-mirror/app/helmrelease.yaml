@@ -25,7 +25,7 @@ spec:
           app:
             image:
               repository: ghcr.io/raylabshq/gitea-mirror
-              tag: v3.51.1@sha256:39fcb330f3882b7f11fc38af1ebb98903ba496e6b159f7c92dbe3438dda0f13d
+              tag: v3.78.0@sha256:d15660a27af1d365c63b41f23a288ae886334a58fc64c5be39953abef024bb7c
             env:
               NODE_ENV: production
               HOST: 0.0.0.0
