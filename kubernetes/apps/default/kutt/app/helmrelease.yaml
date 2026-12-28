@@ -37,7 +37,7 @@ spec:
           app:
             image:
               repository: kutt/kutt
-              tag: v3.2.7@sha256:d9b9df8751d65b94ec3c25b80932175e16205cc8c8c48e8ab0ecce3a0d8f4e36
+              tag: v3.2.10@sha256:17b447cf8541ce42ea25a928c24dec95fdfbdbeb59f8c302590b7674058eb93b
             env:
               TZ: Asia/Kolkata
               PORT: &port 3000
